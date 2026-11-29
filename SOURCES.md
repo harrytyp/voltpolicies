@@ -37,6 +37,7 @@
 | Officials Handbook | [PDF](https://volteuropa.org/storage/officials-handbook.pdf) |
 | Space Policy | [PDF](https://volteuropa.org/storage/pdf/policies/volt-space-policy.pdf) |
 | volt eur electoral moonshot program v5 final (1) | [PDF](https://volteuropa.org/storage/pdf/policies/volt_-eur-electoral-moonshot-program_v5-final-(1).pdf) |
+| volt eur electoral moonshot program v5 final (1) | [PDF](https://volteuropa.org/storage/pdf/eu-elections-2024/volt-eur-electoral-moonshot-program_v5-final-(1).pdf) |
 
 ---
 
