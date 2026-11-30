@@ -299,7 +299,7 @@
 | Volt Estland News | 12 | RSS + Scraping |
 | Volt Europa News | 226 | RSS + Scraping |
 | Volt Finnland News | 0 | RSS + Scraping |
-| Volt Frankreich News | 388 | RSS + Scraping |
+| Volt Frankreich News | 390 | RSS + Scraping |
 | Volt Griechenland News | 6 | RSS + Scraping |
 | Volt Irland News | 21 | RSS + Scraping |
 | Volt Italien News | 14 | RSS + Scraping |
@@ -314,7 +314,7 @@
 | Volt Polen News | 14 | RSS + Scraping |
 | Volt Portugal News | 7 | RSS + Scraping |
 | Volt Rumänien News | 0 | RSS + Scraping |
-| Volt Schweden News | 78 | RSS + Scraping |
+| Volt Schweden News | 80 | RSS + Scraping |
 | Volt Schweiz News | 61 | RSS + Scraping |
 | Volt Slowakei News | 30 | RSS + Scraping |
 | Volt Slowenien News | 37 | RSS + Scraping |
@@ -326,7 +326,7 @@
 | Volt Zypern News | 14 | RSS + Scraping |
 | Volt in the Press Mastodon  | 146 | Mastodon API |
 | Volt Österreich News | 66 | RSS + Scraping |
-| **Total** | **4861** | |
+| **Total** | **4865** | |
 
 ---
 
