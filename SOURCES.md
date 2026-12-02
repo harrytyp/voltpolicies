@@ -101,6 +101,14 @@
 
 ---
 
+## 🏳️ Volt Deutschland Statuten
+
+| Document | PDF |
+|----------|-----|
+| grundsatzprogramm volt deutschland 2026 11 21 | [PDF](https://voltdeutschland.org/storage/assets-de/pdf/politische_programme_de/grundsatzprogramm_volt_deutschland_2026-11-21.pdf) |
+
+---
+
 ## 🏳️ Volt Deutschland Wahlprogramme
 
 | Document | PDF |
@@ -297,7 +305,7 @@
 | Volt Deutschland News | 197 | RSS + Scraping |
 | Volt Dänemark News | 0 | RSS + Scraping |
 | Volt Estland News | 12 | RSS + Scraping |
-| Volt Europa News | 226 | RSS + Scraping |
+| Volt Europa News | 227 | RSS + Scraping |
 | Volt Finnland News | 0 | RSS + Scraping |
 | Volt Frankreich News | 390 | RSS + Scraping |
 | Volt Griechenland News | 6 | RSS + Scraping |
@@ -326,7 +334,7 @@
 | Volt Zypern News | 14 | RSS + Scraping |
 | Volt in the Press Mastodon  | 146 | Mastodon API |
 | Volt Österreich News | 66 | RSS + Scraping |
-| **Total** | **4865** | |
+| **Total** | **4866** | |
 
 ---
 
