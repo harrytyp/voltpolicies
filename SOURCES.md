@@ -106,6 +106,9 @@
 | Document | PDF |
 |----------|-----|
 | grundsatzprogramm volt deutschland 2026 11 21 | [PDF](https://voltdeutschland.org/storage/assets-de/pdf/politische_programme_de/grundsatzprogramm_volt_deutschland_2026-11-21.pdf) |
+| unvereinbarkeitsbeschluss antisemitismus und zum schutz judischen lebens nov 2025 | [PDF](https://voltdeutschland.org/storage/assets-de/pdf/politische_programme_de/unvereinbarkeitsbeschluss-antisemitismus-und-zum-schutz-judischen-lebens_nov_2025.pdf) |
+| unvereinbarkeitsbeschluss fur jegliche zusammenarbeit mit rassistischen, rechtsextremen, demokratie und verfassungsfeindlichen gruppierungen und parteien, insbesondere der afd nov 2025 | [PDF](https://voltdeutschland.org/storage/assets-de/pdf/politische_programme_de/unvereinbarkeitsbeschluss-fur-jegliche-zusammenarbeit-mit-rassistischen,-rechtsextremen,-demokratie-und-verfassungsfeindlichen-gruppierungen-und-parteien,-insbesondere-der-afd_nov_2025.pdf) |
+| unvereinbarkeitsbeschluss linksextremismus mai 2021 | [PDF](https://voltdeutschland.org/storage/assets-de/pdf/politische_programme_de/unvereinbarkeitsbeschluss-linksextremismus_mai_2021.pdf) |
 
 ---
 
@@ -302,7 +305,7 @@
 | Volt Albanien News | 15 | RSS + Scraping |
 | Volt Belgien News | 85 | RSS + Scraping |
 | Volt Bulgarien News | 10 | RSS + Scraping |
-| Volt Deutschland News | 197 | RSS + Scraping |
+| Volt Deutschland News | 199 | RSS + Scraping |
 | Volt Dänemark News | 0 | RSS + Scraping |
 | Volt Estland News | 12 | RSS + Scraping |
 | Volt Europa News | 227 | RSS + Scraping |
@@ -334,7 +337,7 @@
 | Volt Zypern News | 14 | RSS + Scraping |
 | Volt in the Press Mastodon  | 146 | Mastodon API |
 | Volt Österreich News | 66 | RSS + Scraping |
-| **Total** | **4872** | |
+| **Total** | **4874** | |
 
 ---
 
