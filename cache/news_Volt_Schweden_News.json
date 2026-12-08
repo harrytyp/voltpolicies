@@ -686,5 +686,21 @@
     "date": "",
     "source": "Volt Schweden",
     "via": "website_scrape"
+  },
+  {
+    "title": "Debatt: Låt Volt bli Sveriges socialliberala parti (Tidningen Syre)",
+    "link": "https://voltsverige.org/nyheter/debatt-lat-volt-bli-sveriges-socialliberala-parti",
+    "description": "Läs hela debattartikeln på Tidningen Syre: https://tidningensyre.se/2026/05-december-2026/lat-volt-bli-sveriges-socialliberala-parti/",
+    "date": "Sat, 05 Dec 2026 15:00:00 +0100",
+    "source": "Volt Schweden RSS",
+    "via": "rss"
+  },
+  {
+    "title": "Debatt: Med enbart marknadspolitik föll barriären mot ytterhögern (Dagens Arena)Centerpartiet och Liberalerna föll för att de reducerat liberalismen till ensidig marknadsliberalism. Sverige behöver en",
+    "link": "https://www.voltsverige.org/nyheter/debatt-med-enbart-marknadspolitik-foll-barriaren-mot-ytterhogern",
+    "description": "",
+    "date": "",
+    "source": "Volt Schweden",
+    "via": "website_scrape"
   }
 ]
