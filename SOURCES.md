@@ -106,6 +106,7 @@
 | Document | PDF |
 |----------|-----|
 | grundsatzprogramm volt deutschland 2026 11 21 | [PDF](https://voltdeutschland.org/storage/assets-de/pdf/politische_programme_de/grundsatzprogramm_volt_deutschland_2026-11-21.pdf) |
+| regelwerk von volt deutschland | [PDF](https://voltdeutschland.org/storage/assets-de/pdf/statuten_de/regelwerk-von-volt-deutschland.pdf) |
 | unvereinbarkeitsbeschluss antisemitismus und zum schutz judischen lebens nov 2025 | [PDF](https://voltdeutschland.org/storage/assets-de/pdf/politische_programme_de/unvereinbarkeitsbeschluss-antisemitismus-und-zum-schutz-judischen-lebens_nov_2025.pdf) |
 | unvereinbarkeitsbeschluss fur jegliche zusammenarbeit mit rassistischen, rechtsextremen, demokratie und verfassungsfeindlichen gruppierungen und parteien, insbesondere der afd nov 2025 | [PDF](https://voltdeutschland.org/storage/assets-de/pdf/politische_programme_de/unvereinbarkeitsbeschluss-fur-jegliche-zusammenarbeit-mit-rassistischen,-rechtsextremen,-demokratie-und-verfassungsfeindlichen-gruppierungen-und-parteien,-insbesondere-der-afd_nov_2025.pdf) |
 | unvereinbarkeitsbeschluss linksextremismus mai 2021 | [PDF](https://voltdeutschland.org/storage/assets-de/pdf/politische_programme_de/unvereinbarkeitsbeschluss-linksextremismus_mai_2021.pdf) |
@@ -308,11 +309,11 @@
 | Volt Deutschland News | 201 | RSS + Scraping |
 | Volt Dänemark News | 0 | RSS + Scraping |
 | Volt Estland News | 12 | RSS + Scraping |
-| Volt Europa News | 232 | RSS + Scraping |
+| Volt Europa News | 233 | RSS + Scraping |
 | Volt Finnland News | 0 | RSS + Scraping |
-| Volt Frankreich News | 396 | RSS + Scraping |
+| Volt Frankreich News | 398 | RSS + Scraping |
 | Volt Griechenland News | 6 | RSS + Scraping |
-| Volt Irland News | 21 | RSS + Scraping |
+| Volt Irland News | 22 | RSS + Scraping |
 | Volt Italien News | 14 | RSS + Scraping |
 | Volt Kosovo News | 6 | RSS + Scraping |
 | Volt Kroatien News | 37 | RSS + Scraping |
@@ -320,7 +321,7 @@
 | Volt Litauen News | 0 | RSS + Scraping |
 | Volt Luxemburg News | 74 | RSS + Scraping |
 | Volt Malta News | 56 | RSS + Scraping |
-| Volt Niederlande News | 385 | RSS + Scraping |
+| Volt Niederlande News | 387 | RSS + Scraping |
 | Volt Norwegen News | 21 | RSS + Scraping |
 | Volt Polen News | 19 | RSS + Scraping |
 | Volt Portugal News | 9 | RSS + Scraping |
@@ -337,7 +338,7 @@
 | Volt Zypern News | 14 | RSS + Scraping |
 | Volt in the Press Mastodon  | 146 | Mastodon API |
 | Volt Österreich News | 68 | RSS + Scraping |
-| **Total** | **4909** | |
+| **Total** | **4915** | |
 
 ---
 
