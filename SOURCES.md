@@ -106,6 +106,7 @@
 | Document | PDF |
 |----------|-----|
 | grundsatzprogramm volt deutschland 2026 11 21 | [PDF](https://voltdeutschland.org/storage/assets-de/pdf/politische_programme_de/grundsatzprogramm_volt_deutschland_2026-11-21.pdf) |
+| regelwerk volt deutschland | [PDF](https://voltdeutschland.org/storage/assets-de/pdf/statuten_de/regelwerk-volt-deutschland.pdf) |
 | regelwerk von volt deutschland | [PDF](https://voltdeutschland.org/storage/assets-de/pdf/statuten_de/regelwerk-von-volt-deutschland.pdf) |
 | unvereinbarkeitsbeschluss antisemitismus und zum schutz judischen lebens nov 2025 | [PDF](https://voltdeutschland.org/storage/assets-de/pdf/politische_programme_de/unvereinbarkeitsbeschluss-antisemitismus-und-zum-schutz-judischen-lebens_nov_2025.pdf) |
 | unvereinbarkeitsbeschluss fur jegliche zusammenarbeit mit rassistischen, rechtsextremen, demokratie und verfassungsfeindlichen gruppierungen und parteien, insbesondere der afd nov 2025 | [PDF](https://voltdeutschland.org/storage/assets-de/pdf/politische_programme_de/unvereinbarkeitsbeschluss-fur-jegliche-zusammenarbeit-mit-rassistischen,-rechtsextremen,-demokratie-und-verfassungsfeindlichen-gruppierungen-und-parteien,-insbesondere-der-afd_nov_2025.pdf) |
@@ -321,12 +322,12 @@
 | Volt Litauen News | 0 | RSS + Scraping |
 | Volt Luxemburg News | 74 | RSS + Scraping |
 | Volt Malta News | 56 | RSS + Scraping |
-| Volt Niederlande News | 387 | RSS + Scraping |
+| Volt Niederlande News | 389 | RSS + Scraping |
 | Volt Norwegen News | 21 | RSS + Scraping |
 | Volt Polen News | 19 | RSS + Scraping |
 | Volt Portugal News | 9 | RSS + Scraping |
 | Volt Rumänien News | 0 | RSS + Scraping |
-| Volt Schweden News | 88 | RSS + Scraping |
+| Volt Schweden News | 90 | RSS + Scraping |
 | Volt Schweiz News | 61 | RSS + Scraping |
 | Volt Slowakei News | 30 | RSS + Scraping |
 | Volt Slowenien News | 37 | RSS + Scraping |
@@ -338,7 +339,7 @@
 | Volt Zypern News | 14 | RSS + Scraping |
 | Volt in the Press Mastodon  | 146 | Mastodon API |
 | Volt Österreich News | 68 | RSS + Scraping |
-| **Total** | **4915** | |
+| **Total** | **4919** | |
 
 ---
 
