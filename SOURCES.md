@@ -327,7 +327,7 @@
 | Volt Polen News | 19 | RSS + Scraping |
 | Volt Portugal News | 9 | RSS + Scraping |
 | Volt Rumänien News | 0 | RSS + Scraping |
-| Volt Schweden News | 90 | RSS + Scraping |
+| Volt Schweden News | 91 | RSS + Scraping |
 | Volt Schweiz News | 61 | RSS + Scraping |
 | Volt Slowakei News | 30 | RSS + Scraping |
 | Volt Slowenien News | 37 | RSS + Scraping |
@@ -339,7 +339,7 @@
 | Volt Zypern News | 14 | RSS + Scraping |
 | Volt in the Press Mastodon  | 146 | Mastodon API |
 | Volt Österreich News | 68 | RSS + Scraping |
-| **Total** | **4919** | |
+| **Total** | **4920** | |
 
 ---
 
