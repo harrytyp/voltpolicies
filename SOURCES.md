@@ -317,7 +317,7 @@
 | Volt Irland News | 22 | RSS + Scraping |
 | Volt Italien News | 14 | RSS + Scraping |
 | Volt Kosovo News | 6 | RSS + Scraping |
-| Volt Kroatien News | 37 | RSS + Scraping |
+| Volt Kroatien News | 38 | RSS + Scraping |
 | Volt Lettland News | 0 | RSS + Scraping |
 | Volt Litauen News | 0 | RSS + Scraping |
 | Volt Luxemburg News | 74 | RSS + Scraping |
@@ -327,11 +327,11 @@
 | Volt Polen News | 19 | RSS + Scraping |
 | Volt Portugal News | 9 | RSS + Scraping |
 | Volt Rumänien News | 0 | RSS + Scraping |
-| Volt Schweden News | 92 | RSS + Scraping |
+| Volt Schweden News | 93 | RSS + Scraping |
 | Volt Schweiz News | 63 | RSS + Scraping |
 | Volt Slowakei News | 30 | RSS + Scraping |
 | Volt Slowenien News | 37 | RSS + Scraping |
-| Volt Spanien News | 138 | RSS + Scraping |
+| Volt Spanien News | 140 | RSS + Scraping |
 | Volt Tschechien News | 24 | RSS + Scraping |
 | Volt Ukraine News | 2 | RSS + Scraping |
 | Volt Ungarn News | 0 | RSS + Scraping |
@@ -339,7 +339,7 @@
 | Volt Zypern News | 14 | RSS + Scraping |
 | Volt in the Press Mastodon  | 146 | Mastodon API |
 | Volt Österreich News | 68 | RSS + Scraping |
-| **Total** | **4923** | |
+| **Total** | **4927** | |
 
 ---
 
