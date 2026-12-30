@@ -148,6 +148,14 @@
 
 ---
 
+## 🏳️ Volt Italien - /programma
+
+| Document | PDF |
+|----------|-----|
+| Volt Documento approfondimento Dichiarazione di Amsterdam | [PDF](https://www.voltitalia.it/wp-content/uploads/2026/12/Volt_Documento_approfondimento_Dichiarazione_di_Amsterdam.pdf) |
+
+---
+
 ## 🏳️ Volt LU
 
 | Document | PDF |
@@ -310,9 +318,9 @@
 | Volt Deutschland News | 203 | RSS + Scraping |
 | Volt Dänemark News | 0 | RSS + Scraping |
 | Volt Estland News | 12 | RSS + Scraping |
-| Volt Europa News | 234 | RSS + Scraping |
+| Volt Europa News | 235 | RSS + Scraping |
 | Volt Finnland News | 0 | RSS + Scraping |
-| Volt Frankreich News | 398 | RSS + Scraping |
+| Volt Frankreich News | 400 | RSS + Scraping |
 | Volt Griechenland News | 6 | RSS + Scraping |
 | Volt Irland News | 22 | RSS + Scraping |
 | Volt Italien News | 14 | RSS + Scraping |
@@ -339,7 +347,7 @@
 | Volt Zypern News | 14 | RSS + Scraping |
 | Volt in the Press Mastodon  | 146 | Mastodon API |
 | Volt Österreich News | 68 | RSS + Scraping |
-| **Total** | **4930** | |
+| **Total** | **4933** | |
 
 ---
 
