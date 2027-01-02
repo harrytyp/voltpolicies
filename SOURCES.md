@@ -318,7 +318,7 @@
 | Volt Deutschland News | 203 | RSS + Scraping |
 | Volt Dänemark News | 0 | RSS + Scraping |
 | Volt Estland News | 12 | RSS + Scraping |
-| Volt Europa News | 235 | RSS + Scraping |
+| Volt Europa News | 236 | RSS + Scraping |
 | Volt Finnland News | 0 | RSS + Scraping |
 | Volt Frankreich News | 400 | RSS + Scraping |
 | Volt Griechenland News | 6 | RSS + Scraping |
@@ -347,7 +347,7 @@
 | Volt Zypern News | 14 | RSS + Scraping |
 | Volt in the Press Mastodon  | 146 | Mastodon API |
 | Volt Österreich News | 68 | RSS + Scraping |
-| **Total** | **4933** | |
+| **Total** | **4934** | |
 
 ---
 
